@@ -1,3 +1,5 @@
-### References
-- **8-bit AVR architecture** : 
+### AVR references
+- **8-bit AVR** :
+
+### ARM references 
 - **ARM Aarch32** : 
