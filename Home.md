@@ -2,4 +2,4 @@
 - **8-bit AVR** :
 
 ### ARM references 
-- **ARM Aarch32** : 
+- **AArch32** : 
